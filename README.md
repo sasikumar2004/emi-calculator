@@ -2,6 +2,8 @@
 
 A small React component that calculates the monthly EMI, total interest and total payment for a loan.
 
+**Live demo:** https://emi-calculator-murex-iota.vercel.app/
+
 ## Run it
 
 ```bash
